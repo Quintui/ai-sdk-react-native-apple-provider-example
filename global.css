@@ -1,3 +1,49 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  :root {
+    /* Dark refined palette - inspired by Apple's WWDC dark mode */
+    --color-bg-primary: #0a0a0c;
+    --color-bg-secondary: #141417;
+    --color-bg-tertiary: #1c1c21;
+    --color-bg-elevated: #232329;
+
+    /* Surfaces with subtle warmth */
+    --color-surface: rgba(255, 255, 255, 0.03);
+    --color-surface-hover: rgba(255, 255, 255, 0.06);
+    --color-surface-active: rgba(255, 255, 255, 0.09);
+
+    /* Text hierarchy */
+    --color-text-primary: #f5f5f7;
+    --color-text-secondary: rgba(245, 245, 247, 0.7);
+    --color-text-tertiary: rgba(245, 245, 247, 0.45);
+    --color-text-muted: rgba(245, 245, 247, 0.25);
+
+    /* Accent - warm coral/orange for energy */
+    --color-accent: #ff6b4a;
+    --color-accent-soft: rgba(255, 107, 74, 0.15);
+    --color-accent-glow: rgba(255, 107, 74, 0.4);
+
+    /* AI response - cool blue for intelligence */
+    --color-ai: #4a9eff;
+    --color-ai-soft: rgba(74, 158, 255, 0.12);
+    --color-ai-glow: rgba(74, 158, 255, 0.35);
+
+    /* Success/Status */
+    --color-success: #30d158;
+    --color-success-soft: rgba(48, 209, 88, 0.15);
+
+    /* Borders */
+    --color-border: rgba(255, 255, 255, 0.08);
+    --color-border-subtle: rgba(255, 255, 255, 0.04);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.6);
+    --shadow-glow-accent: 0 0 40px var(--color-accent-glow);
+    --shadow-glow-ai: 0 0 40px var(--color-ai-glow);
+  }
+}
