@@ -38,21 +38,21 @@ export function FeatureCard({ icon, title, description, delay = 0, onPress }: Fe
         onPressIn={handlePressIn}
         onPressOut={handlePressOut}
         style={animatedStyle}
-        className="bg-bg-tertiary/60 mb-3 rounded-2xl border border-border p-5 active:bg-surface-active">
+        className="bg-bg-tertiary/60 mb-4 rounded-3xl border border-border p-6 active:bg-surface-active">
         <View className="flex-row items-center">
           {/* Icon */}
-          <View className="mr-4 h-12 w-12 items-center justify-center rounded-xl bg-ai-soft">
-            <Text className="text-2xl">{icon}</Text>
+          <View className="mr-5 h-16 w-16 items-center justify-center rounded-2xl bg-ai-soft">
+            <Text className="text-3xl">{icon}</Text>
           </View>
 
           {/* Content */}
           <View className="flex-1">
-            <Text className="mb-0.5 text-base font-semibold text-text-primary">{title}</Text>
-            <Text className="text-sm leading-snug text-text-secondary">{description}</Text>
+            <Text className="mb-1 text-xl font-semibold text-text-primary">{title}</Text>
+            <Text className="text-base leading-snug text-text-secondary">{description}</Text>
           </View>
 
           {/* Arrow */}
-          <Text className="text-lg text-text-tertiary">→</Text>
+          <Text className="text-2xl text-text-tertiary">→</Text>
         </View>
       </AnimatedPressable>
     </Animated.View>

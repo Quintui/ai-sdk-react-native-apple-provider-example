@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ['./App.{js,ts,tsx}', './components/**/*.{js,ts,tsx}'],
+  content: ['./App.{js,ts,tsx}', './components/**/*.{js,ts,tsx}', './screens/**/*.{js,ts,tsx}'],
   presets: [require('nativewind/preset')],
   theme: {
     extend: {
@@ -35,6 +35,10 @@ module.exports = {
         success: {
           DEFAULT: 'var(--color-success)',
           soft: 'var(--color-success-soft)',
+        },
+        warning: {
+          DEFAULT: '#f59e0b',
+          soft: 'rgba(245, 158, 11, 0.15)',
         },
         border: {
           DEFAULT: 'var(--color-border)',

@@ -37,8 +37,8 @@ export function ChatInput({ onSend, isLoading = false, disabled = false }: ChatI
   };
 
   return (
-    <View className="border-t border-border-subtle bg-bg-secondary px-4 pb-8 pt-4">
-      <View className="flex-row items-end rounded-3xl border border-border bg-bg-tertiary">
+    <View className="border-t border-border-subtle bg-bg-secondary px-5 pb-8 pt-5">
+      <View className="flex-row items-center rounded-3xl border border-border bg-bg-tertiary">
         {/* Text input */}
         <TextInput
           value={text}
@@ -48,7 +48,8 @@ export function ChatInput({ onSend, isLoading = false, disabled = false }: ChatI
           multiline
           maxLength={2000}
           editable={!disabled}
-          className="max-h-32 min-h-[48px] flex-1 px-5 py-4 text-base text-text-primary"
+          className="max-h-36 min-h-[56px] flex-1 px-6 text-lg text-text-primary"
+          style={{ paddingTop: 16, paddingBottom: 16 }}
           onSubmitEditing={handleSend}
           blurOnSubmit={false}
         />
@@ -60,13 +61,14 @@ export function ChatInput({ onSend, isLoading = false, disabled = false }: ChatI
           onPressOut={handlePressOut}
           disabled={!canSend}
           style={animatedButtonStyle}
-          className={`m-2 h-11 w-11 items-center justify-center rounded-2xl ${
+          className={`m-3 h-14 w-14 items-center justify-center rounded-2xl ${
             canSend ? 'bg-accent' : 'bg-bg-elevated'
           }`}>
           {isLoading ? (
             <ActivityIndicator size="small" color="#fff" />
           ) : (
-            <Text className={`text-lg font-semibold ${canSend ? 'text-white' : 'text-text-muted'}`}>
+            <Text
+              className={`text-2xl font-semibold ${canSend ? 'text-white' : 'text-text-muted'}`}>
               ↑
             </Text>
           )}
@@ -74,7 +76,7 @@ export function ChatInput({ onSend, isLoading = false, disabled = false }: ChatI
       </View>
 
       {/* Helper text */}
-      <Text className="mt-3 text-center text-xs text-text-tertiary">
+      <Text className="mt-4 text-center text-base text-text-tertiary">
         Powered by on-device Apple Intelligence • iOS 26+
       </Text>
     </View>
